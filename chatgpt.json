@@ -6,6 +6,27 @@
   "language": "ja",
   "items": [
     {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-1-2026-find-movies-and-showtimes-in-chatgpt",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "ChatGPTで映画館・上映時間を検索",
+      "date_published": "2026-12-01T00:00:00-08:00",
+      "content_text": "■ 何が変わった\n映画館や上映時間を比較し、チケット販売サイトへ移動可能。\n■ 使いどころ\n近くの映画館や希望時間の上映を探す。\n■ 注意点\n米国のFree・Go・Plus・未ログイン向けに順次提供。購入はFandangoで行う。"
+    },
+    {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-1-2026-buy-gift-cards-directly-in-chatgpt",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "ChatGPTのギフトカードを直接購入",
+      "date_published": "2026-12-01T00:00:00-08:00",
+      "content_text": "■ 何が変わった\n設定からデジタルギフトカードを購入・送付可能。\n■ 使いどころ\n対象の購読料やクレジット購入に使える残高を贈る。\n■ 注意点\n米国のWeb・デスクトップで順次提供。利用対象に制限あり。"
+    },
+    {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#november-30-2026-find-live-events-in-chatgpt",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "ChatGPTでライブイベントを検索",
+      "date_published": "2026-11-30T00:00:00-08:00",
+      "content_text": "■ 何が変わった\nコンサートやスポーツ、演劇などを検索し、販売サイトへ移動可能。\n■ 使いどころ\n旅行先や近隣の公演を探す。\n■ 注意点\n米国で順次提供。Teams・Business・Enterpriseは対象外。予約・購入は販売サイトで行う。"
+    },
+    {
       "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#november-23-2026-gpt-6-2-now-in-the-chat-tab",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "title": "GPT-6.2、通常のChatにも登場",
