@@ -6,6 +6,34 @@
   "language": "ja",
   "items": [
     {
+      "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "title": "自律型AI「Dots」がPlusにも拡大",
+      "date_published": "2026-12-02T00:00:00-08:00",
+      "content_text": "■ 何が変わった\nPlusの対応地域でDotsを順次提供。活動履歴も確認可能に。\n■ 使いどころ\n価格変動や予定の重複を監視。\n■ 注意点\n18歳以上。Walletは米国の対象者のみ。"
+    },
+    {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-2-2026-an-updated-chatgpt-mobile-experience",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "新モバイル画面がPlus・Businessにも拡大",
+      "date_published": "2026-12-02T00:00:00-08:00",
+      "content_text": "■ 何が変わった\n新しいアプリ画面をPlus・Pro・Businessに順次展開。\n■ 使いどころ\nよく使う機能をタブに固定。\n■ 注意点\nアカウントにより提供時期が異なる。"
+    },
+    {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-2-2026-sign-in-to-websites-with-1password",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "Work・Dotsが1Password連携に対応",
+      "date_published": "2026-12-02T00:00:00-08:00",
+      "content_text": "■ 何が変わった\nクラウドブラウザーで保存済みログインを利用可能に。\n■ 使いどころ\n承認して対応サイトへログイン。\n■ 注意点\n個人用1Passwordが対象。パスワードはAIに非表示。"
+    },
+    {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-2-2026-updated-salesforce-workflows",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "Salesforce連携を強化（ベータ）",
+      "date_published": "2026-12-02T00:00:00-08:00",
+      "content_text": "■ 何が変わった\n営業・マーケティング・見積もり業務の連携を拡充。\n■ 使いどころ\n商談準備や顧客情報の確認。\n■ 注意点\n管理者設定と権限に依存。変更内容は要確認。"
+    },
+    {
       "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-1-2026-find-movies-and-showtimes-in-chatgpt",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "title": "ChatGPTで映画館・上映時間を検索",
