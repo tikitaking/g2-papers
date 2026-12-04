@@ -6,6 +6,20 @@
   "language": "ja",
   "items": [
     {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-3-2026-edit-plugins-directly-in-chatgpt",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "プラグインを画面から直接編集可能に",
+      "date_published": "2026-12-03T00:00:00-08:00",
+      "content_text": "■ 何が変わった\nチャットを開始せず、プラグインの指示や参照ファイル、スキルを直接編集可能に。\n■ 使いどころ\nPluginsの三点メニューからEditを選び、細かな修正を行う。\n■ 注意点\n編集権限が必要。従来のチャットによる変更も可能。"
+    },
+    {
+      "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-3-2026-tax-checkup-in-chatgpt",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "米国向け税金チェック機能が登場",
+      "date_published": "2026-12-03T00:00:00-08:00",
+      "content_text": "■ 何が変わった\n税額や還付額の概算、適用可能な税優遇の確認を支援。\n■ 使いどころ\n手元の情報から申告準備を開始。銀行連携は不要。\n■ 注意点\n米国の対象Free・Go・Plus・Pro向け。申告・納税の代行は不可。"
+    },
+    {
       "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
       "title": "自律型AI「Dots」がPlusにも拡大",
