@@ -6,6 +6,13 @@
   "language": "ja",
   "items": [
     {
+      "id": "https://help.openai.com/en/articles/20001601-composer-predictions",
+      "url": "https://help.openai.com/en/articles/20001601-composer-predictions",
+      "title": "Proの次の入力候補が正式版に",
+      "date_published": "2026-12-04T00:00:00-08:00",
+      "content_text": "■ 何が変わった\n次のメッセージを提案する機能が正式版に。WorkやCodexクラウドにも順次拡大。\n■ 使いどころ\nPCはTab、スマホはSpaceで候補を取り込み、編集して送信。\n■ 注意点\n対象地域の18歳以上のProなど。通常Chatは対象外。候補生成は無料、送信は通常の利用制限が適用。"
+    },
+    {
       "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#december-3-2026-edit-plugins-directly-in-chatgpt",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "title": "プラグインを画面から直接編集可能に",
