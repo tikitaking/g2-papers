@@ -6,6 +6,20 @@
   "language": "ja",
   "items": [
     {
+      "id": "https://joma.amegroups.org/article/view/8696",
+      "url": "https://joma.amegroups.org/article/view/8696",
+      "title": "顎矯正手術のVSP：手術時間・麻酔・気道管理",
+      "date_published": "2026-12-09T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：VSPは手術精度を維持・改善し、手術時間短縮の可能性。\n■ Clinical take：骨移動に伴う気道変化も術前に評価。\n■ Limitation：ナラティブレビュー。麻酔時間・合併症への効果は未確定。"
+    },
+    {
+      "id": "10.1186/s40902-026-00540-w",
+      "url": "https://link.springer.com/article/10.1186/s40902-026-00540-w",
+      "title": "顎矯正術後の顔貌予測：AIと3D技術の限界",
+      "date_published": "2026-12-07T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：従来3D予測の全顔平均誤差0.3～2.9mm。口唇・鼻周囲・オトガイは予測困難。\n■ Clinical take：部位別誤差を考慮し、AI予測を確定的な術後像と扱わない。\n■ Limitation：小規模単施設研究、外部検証不足。ナラティブレビュー。"
+    },
+    {
       "id": "10.1093/asj/sjag238",
       "url": "https://doi.org/10.1093/asj/sjag238",
       "title": "鼻中隔延長移植：垂直型と水平型のRCT（62例）",
