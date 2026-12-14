@@ -6,6 +6,20 @@
   "language": "ja",
   "items": [
     {
+      "id": "https://pubmed.ncbi.nlm.nih.gov/43184410/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184410/",
+      "title": "PRS：斜鼻の逆方向外側骨切り術44例",
+      "date_published": "2026-12-14T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：44例、12か月満足度4.89/5。骨切り不成功による再手術なし。\n■ Clinical take：高度な鼻骨偏位の矯正における骨切りの選択肢。\n■ Limitation：後ろ向き・対照なし。DOI未確認、PubMed転載抄録に基づく。"
+    },
+    {
+      "id": "10.1007/s00266-026-06434-6",
+      "url": "https://doi.org/10.1007/s00266-026-06434-6",
+      "title": "鼻形成術：鼻背温存・骨切り・術式評価の再検討",
+      "date_published": "2026-12-09T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：鼻背温存は不整が少ない可能性とハンプ残存・再発の懸念。ピエゾの長期優位性は未確立。\n■ Clinical take：術式名より個別操作と評価項目・時期を重視。\n■ Limitation：ナラティブレビュー、研究重複・異質性。新規メタ解析なし。"
+    },
+    {
       "id": "https://joma.amegroups.org/article/view/8696",
       "url": "https://joma.amegroups.org/article/view/8696",
       "title": "顎矯正手術のVSP：手術時間・麻酔・気道管理",
