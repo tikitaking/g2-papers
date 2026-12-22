@@ -6,6 +6,27 @@
   "language": "ja",
   "items": [
     {
+      "id": "10.1016/j.jcms.2026.109988",
+      "url": "https://doi.org/10.1016/j.jcms.2026.109988",
+      "title": "低侵襲Le Fort I：47例のRCTで出血・浮腫軽減",
+      "date_published": "2026-12-15T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★★☆】\n■ Key finding：47例解析。低侵襲法で出血・手術時間・浮腫・入院期間が減少。疼痛差なし。\n■ Clinical take：適応症例で早期回復を改善する可能性。\n■ Limitation：単施設、ASA I、長期安定性は抄録で不明。"
+    },
+    {
+      "id": "10.1016/j.jcms.2026.109981",
+      "url": "https://doi.org/10.1016/j.jcms.2026.109981",
+      "title": "上下顎骨切り術：デジタル計画と従来法のRCT",
+      "date_published": "2026-12-15T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★★☆】\n■ Key finding：骨格性III級24例。手術精度に有意差なし。2.5年までの骨格変化パターンに差。\n■ Clinical take：デジタル計画の精度優越性は未証明。\n■ Limitation：少数例、長期ANB差は探索的。"
+    },
+    {
+      "id": "10.1016/j.jcms.2026.109992",
+      "url": "https://doi.org/10.1016/j.jcms.2026.109992",
+      "title": "上顎4点位置決め法：中間スプリントとの比較",
+      "date_published": "2026-12-14T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：34例。全体3D誤差は有意差なし。梨状口・切歯領域で4点法が高精度。\n■ Clinical take：部位別の位置決め精度を考慮。\n■ Limitation：少数例、無作為化・長期成績は抄録で不明。"
+    },
+    {
       "id": "10.1093/asjof/ojag190",
       "url": "https://academic.oup.com/asjopenforum/article/doi/10.1093/asjof/ojag190/9201165",
       "title": "Deep-plane facelift：下顎靱帯切離の必要性をRCTで検証",
