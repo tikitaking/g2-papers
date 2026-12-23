@@ -6,6 +6,20 @@
   "language": "ja",
   "items": [
     {
+      "id": "10.1055/a-3012-8897",
+      "url": "https://doi.org/10.1055/a-3012-8897",
+      "title": "鼻形成術：スマホ3D画像から鼻翼軟骨形態を推定",
+      "date_published": "2026-12-04T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：19例の前向き研究。鼻翼軟骨の頭側配向の推定AUC 0.911。\n■ Clinical take：外鼻と術中軟骨の3D記録は術前評価の基盤となり得る。\n■ Limitation：少数例の概念実証。外部検証・臨床効果は未確立。"
+    },
+    {
+      "id": "10.1007/s00266-026-06455-1",
+      "url": "https://doi.org/10.1007/s00266-026-06455-1",
+      "title": "ミニリフトの定義：78文献のスコーピングレビュー",
+      "date_published": "2026-12-02T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：78文献を検討。ミニリフトは剥離層やSMAS操作が一定せず、deep planeも含む。\n■ Clinical take：短い切開だけでなく剥離層・SMAS・靱帯切離・頸部処理を明記。\n■ Limitation：分類案は未検証。術式間の成績比較ではない。"
+    },
+    {
       "id": "10.1016/j.jcms.2026.109988",
       "url": "https://doi.org/10.1016/j.jcms.2026.109988",
       "title": "低侵襲Le Fort I：47例のRCTで出血・浮腫軽減",
