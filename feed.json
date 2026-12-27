@@ -6,6 +6,34 @@
   "language": "ja",
   "items": [
     {
+      "id": "10.1007/s00266-026-06500-z",
+      "url": "https://doi.org/10.1007/s00266-026-06500-z",
+      "title": "鼻形成術71例：鼻柱瘢痕と縫合糸・皮膚厚",
+      "date_published": "2026-12-16T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：71例、術後12か月。吸収糸と非吸収糸で瘢痕に有意差なし。薄い皮膚は目立たない瘢痕のオッズ低下（OR 0.11）。\n■ Clinical take：縫合糸だけでなく皮膚特性を考慮。\n■ Limitation：後ろ向き、写真による皮膚厚分類、単一評価者。"
+    },
+    {
+      "id": "10.1055/a-3023-7949",
+      "url": "https://doi.org/10.1055/a-3023-7949",
+      "title": "鼻形成術のAI活用：28研究のレビュー",
+      "date_published": "2026-12-15T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：28研究の多くはエビデンスIV/V。患者説明・術前計画・整容評価に応用。\n■ Clinical take：AIは補助として活用し、術後予測の保証は避ける。\n■ Limitation：ナラティブレビュー、外部検証不足。"
+    },
+    {
+      "id": "10.1007/s00266-026-06519-2",
+      "url": "https://doi.org/10.1007/s00266-026-06519-2",
+      "title": "Tension nose：上外側鼻軟骨のCT解析143例",
+      "date_published": "2026-12-14T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：143例。上外側鼻軟骨面積は群間有意差なし。鼻突出度と関連。\n■ Clinical take：鼻背下降量とmiddle vaultの支持温存を重視。\n■ Limitation：後ろ向き画像研究、術後成績未検証。"
+    },
+    {
+      "id": "10.1097/SCS.0000000000013648",
+      "url": "https://doi.org/10.1097/SCS.0000000000013648",
+      "title": "上下顎骨切り術：改良ロッキングプレートの中期精度",
+      "date_published": "2026-12-14T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：20例、平均9.65か月。ANS/PNSの平均絶対誤差は各方向1mm未満。PNSは17例で計画より下方。\n■ Clinical take：上顎後方部と口蓋平面の位置を評価。\n■ Limitation：対照なし、術直後CTなし。位置決め誤差と後戻りを区別不能。"
+    },
+    {
       "id": "10.1177/26893614261505714",
       "url": "https://journals.sagepub.com/doi/10.1177/26893614261505714",
       "title": "Toriumi：第8・9肋軟骨の軟骨膜温存No Carve法",
