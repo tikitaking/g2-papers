@@ -6,6 +6,20 @@
   "language": "ja",
   "items": [
     {
+      "id": "10.4317/medoral.28393",
+      "url": "https://doi.org/10.4317/medoral.28393",
+      "title": "BSSO：Z型骨切りで骨接触面積が24.6%増加",
+      "date_published": "2026-12-13T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：14例の前向き比較。Z型は骨接触面積4.81対3.86cm²（p=0.037）。\n■ Clinical take：骨接触面積を増やす術式候補。\n■ Limitation：非無作為、少数例、左右の相関未調整。骨癒合・神経障害の改善は未証明。"
+    },
+    {
+      "id": "10.1016/j.jormas.2026.103084",
+      "url": "https://doi.org/10.1016/j.jormas.2026.103084",
+      "title": "顎矯正手術83例RCT：術前説明方法と満足度",
+      "date_published": "2026-11-10T00:00:00Z",
+      "content_text": "【臨床的重要度 ★★★☆☆】\n■ Key finding：83例RCT。書面・視覚教材群と口頭説明群で疼痛・不安に有意差なし。満足度は口頭群が高い。\n■ Clinical take：教材の追加だけでなく対話を重視。\n■ Limitation：少数例、説明方法の一般化には追加検証が必要。"
+    },
+    {
       "id": "10.1093/asj/sjag264",
       "url": "https://doi.org/10.1093/asj/sjag264",
       "title": "内視鏡フェイスリフト158例：頬骨顔面神経の術中解剖",
